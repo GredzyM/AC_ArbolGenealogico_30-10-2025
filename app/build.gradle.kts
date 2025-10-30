@@ -48,7 +48,7 @@ configurations.all {
 }
 
 dependencies {
-	implementation("org.osmdroid:osmdroid-android:6.1.18")
+	implementation("com.google.android.gms:play-services-maps:18.2.0")
 
 	// Provide Guava's ListenableFuture implementation explicitly
 	implementation("com.google.guava:guava:32.1.3-android")
@@ -59,8 +59,9 @@ dependencies {
 	implementation("com.google.android.material:material:1.12.0")
 	implementation("androidx.constraintlayout:constraintlayout:2.1.4")
 	implementation("androidx.fragment:fragment:1.8.4")
+    implementation(libs.play.services.maps)
 
-	testImplementation("junit:junit:4.13.2")
+    testImplementation("junit:junit:4.13.2")
 	androidTestImplementation("androidx.test.ext:junit:1.2.1")
 	androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
 }

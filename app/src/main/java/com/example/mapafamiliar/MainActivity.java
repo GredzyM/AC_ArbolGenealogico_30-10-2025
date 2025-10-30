@@ -13,7 +13,7 @@ public class MainActivity extends AppCompatActivity {
 		setContentView(R.layout.activity_main);
 
 		if (savedInstanceState == null) {
-			Fragment fragment = new MapFragment();
+			Fragment fragment = new GoogleMapFragment();
 			getSupportFragmentManager()
 				.beginTransaction()
 				.replace(R.id.fragment_container, fragment)
